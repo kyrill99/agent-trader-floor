@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-MCP-purple)
 
-> **Four autonomous AI traders, each with a distinct investment persona, independently research and trade equities on a live schedule — powered by Claude, MCP, and the OpenAI Agents SDK.**
+> **Four autonomous AI traders, each with a distinct investment persona, independently research and trade equities on a live schedule (powered by Claude, MCP, and the OpenAI Agents SDK.)**
 
 ---
 
